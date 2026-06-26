@@ -1,0 +1,45 @@
+{
+  "primary_color": "1E4D2B",
+  "accent_color": "C9A24B",
+  "light_accent": "AEC9A4",
+  "bg_base_rgb": [238, 228, 206],
+  "bg_line_rgba": [205, 185, 150],
+
+  "cover_slides": [1],
+  "closing_slides": [64],
+  "toc_slide": 2,
+
+  "dividers": {
+    "3":  ["壹", "本處簡介", []],
+    "6":  ["貳", "檔案管理業務現況", []],
+    "10": ["參", "檔案績效重點", []],
+    "51": ["肆", "檔案特殊績效", ["一、檔案管理特殊績效", "二、檔案管理創新作為", "三、跨機關資源整合共享情形"]],
+    "58": ["伍", "檢討與建議", []],
+    "61": ["陸", "未來努力方向", []]
+  },
+
+  "donuts": {
+    "8": ["image25.png", [12, 88], ["1E4D2B", "C9A24B"], 78]
+  },
+
+  "strip_band_colors": ["336600", "00B050", "28781D"],
+  "strip_line_color": "CC6600",
+
+  "font_map": {
+    "굴림": "微軟正黑體",
+    "-봄IIL": "微軟正黑體",
+    "新細明體": "微軟正黑體",
+    "標楷體": "微軟正黑體",
+    "文鼎中行書": "微軟正黑體",
+    "Microsoft JhengHei": "微軟正黑體",
+    "Century Gothic": "Arial",
+    "Quattrocento Sans": "Arial",
+    "Cordia New": "Arial",
+    "Times New Roman": "Arial"
+  },
+
+  "table_style": "{93296810-A885-4BE3-A3E7-6D5BEEA58F35}",
+  "force_title_color": true,
+  "title_max_y": 1150000,
+  "title_min_font_size": 2400
+}

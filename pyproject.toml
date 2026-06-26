@@ -1,0 +1,13 @@
+[project]
+name = "pptx-beautify"
+version = "0.1.0"
+description = "通用 PPTX 簡報美化工具 — 自動套用紋理背景、統一字體、圖片/圖形特效、表格樣式"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "matplotlib>=3.11.0",
+    "pillow>=12.2.0",
+]
+
+[project.scripts]
+pptx-beautify = "pptx_beautify:main"
